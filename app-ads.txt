@@ -4,6 +4,7 @@ pokkt.com, 7139, RESELLER, c45702d9311e25fd
 appads.in, 107139, RESELLER
 pubmatic.com, 160456, RESELLER, 5d62403b186f2ace
 pubmatic.com, 156520, RESELLER, 5d62403b186f2ace
+google.com, pub-1764911046134768, DIRECT, f08c47fec0942fa0
 bigo.sg, 130, RESELLER
 toponad.com, 16385e313a271a, RESELLER, 1d49fe424a1a456d
 pubmatic.com, 161151, RESELLER, 5d62403b186f2ace
